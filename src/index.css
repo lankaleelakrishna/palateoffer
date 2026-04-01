@@ -1,0 +1,292 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --primary-color: #6a2a5b; /* The purple text */
+  --secondary-color: #d19a3b; /* The gold logo */
+  --text-dark: #333;
+  --bg-color: #f5f5f5;
+  --page-width: 210mm;
+  --page-height: 297mm;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-dark);
+}
+
+.app-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.controls-panel {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 20px;
+  height: fit-content;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+}
+
+.controls-panel h2 {
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.print-btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 20px;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+
+.print-btn:hover {
+  opacity: 0.9;
+}
+
+.print-btn.blink {
+  animation: blink 0.3s ease-in-out;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; transform: translateY(0); }
+  50% { opacity: 0.2; transform: translateY(-2px); }
+}
+
+.preview-panel {
+  flex: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+.a4-page {
+  width: var(--page-width);
+  height: var(--page-height);
+  padding: 0 20mm 30mm 20mm;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  position: relative;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #000;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+/* All pages are now the same fixed size */
+/* remove child-specific height overrides so each page is uniform */
+
+/* Page content styling */
+.letter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 4px solid #7B3B5C;
+  padding: 0 0 0px 0;
+  margin: -25px 0 20px 0;
+  gap: 0;
+}
+
+.logo-left {
+  display: flex;
+  align-items: center;
+  justify-content: centere;
+  gap: 10px;
+  flex: 1;
+}
+
+.logo-f {
+  font-size: 40px;
+  font-weight: 800;
+  color: var(--secondary-color);
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.logo-text-left h1 {
+  color: var(--secondary-color);
+  font-size: 24px;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.logo-text-left p {
+  font-size: 8px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.logo-right h2 {
+  color: #7B3B5C;
+  font-size: 24px;
+  text-align: right;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  flex: 1;
+  margin: 0;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 20px;
+  font-weight: 800;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.date-address {
+  margin-bottom: 10px;
+}
+
+.salutation {
+  margin-bottom: 10px;
+}
+
+ul.clauses {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+ul.clauses li {
+  margin-bottom: 3px;
+  text-align: justify;
+}
+
+ul.clauses li strong {
+  font-weight: 600;
+}
+
+.footer {
+  position: absolute;
+  bottom: 0;
+  left: 20mm;
+  right: 20mm;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #333;
+  font-weight: 500;
+  border-top: 3px solid #7B3B5C;
+  padding-top: 15px;
+  background: white;
+  padding-bottom: 15px;
+}
+
+/* Table styles for Annexure A */
+.salary-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-bottom: 30px;
+}
+
+.salary-table th, .salary-table td {
+  border: 1px solid #000;
+  padding: 10px;
+  text-align: left;
+}
+
+.salary-table th {
+  background-color: #f9f9f9;
+  font-weight: 700;
+}
+
+.salary-table tr td:not(:first-child) {
+  text-align: right;
+}
+
+.sign-section {
+  margin-top: 50px;
+}
+
+/* Print CSS */
+@media print {
+  body {
+    background: none;
+  }
+  .controls-panel {
+    display: none;
+  }
+  .app-container {
+    padding: 0;
+    display: block;
+    max-width: none;
+  }
+  .preview-panel {
+    display: block;
+    gap: 0;
+  }
+  .a4-page {
+    box-shadow: none;
+    margin: 0;
+    padding: 20mm;
+    page-break-after: always;
+  }
+  .a4-page:last-child {
+    page-break-after: auto;
+  }
+  @page {
+    size: A4;
+    margin: 0;
+  }
+}
+
+/* Explicit PDF Export overrides applied dynamically via JS */
+.pdf-export {
+  background: white !important;
+}
+
+.pdf-export .a4-page {
+  margin-bottom: 0 !important;
+  box-shadow: none !important;
+  border: none !important;
+  height: 296mm !important;
+  page-break-inside: avoid;
+}
+
