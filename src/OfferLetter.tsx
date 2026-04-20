@@ -57,7 +57,7 @@ const Footer = () => (
     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
       <MapIcon /> 4th Floor,
 CoKarma Working Space
-Plot No 5, Inorbit Mall Rd, 
+Plot No 5, Inorbit mall Rd, 
 opposite Durgam Cheruvu, HITEC City, Hyderabad, Telangana 500081
     </div>
     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
