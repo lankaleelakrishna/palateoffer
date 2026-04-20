@@ -55,7 +55,7 @@ const EnvelopeIcon = () => (
 const Footer = () => (
   <div className="footer">
     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-      <MapIcon /> 5th Floor, LR Towers, Ayyappa Society, Madhapur, Hyderabad - 500081
+      <MapIcon /> Plot No 5, Inorbit Mall Rd, opposite Durgam Cheruvu, Doctor's Colony, HITEC City, Hyderabad, Telangana 500081
     </div>
     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
       <EnvelopeIcon /> contact@palatenetworks.in
@@ -99,7 +99,7 @@ export const OfferLetter: React.FC<{ data: OfferData }> = ({ data }) => {
 
         <ul className="clauses">
           <li>
-            Appointment and Joining With reference to your application and subsequent interviews with us, on behalf of <strong>Palate Networks Private Limited</strong> (hereby "the Company"), we are pleased to offer you a position as <strong>{role}</strong> subject to the terms and contingencies set forth below. You are tentatively scheduled to join us on <strong>{joinDate}, at {joinTime}</strong>. This offer of employment will remain open until <strong>{offerExpiryDate}</strong>, unless rescinded or modified earlier. If you do decide to accept this offer of employment, please sign this letter, and return it to us as soon as possible.
+            Appointment and Joining With reference to your application and subsequent interviews with us, on behalf of <strong>Palate Networks Private Limited</strong> , we are pleased to offer you a position as <strong>{role}</strong> subject to the terms and contingencies set forth below. You are tentatively scheduled to join us on <strong>{joinDate}, at {joinTime}</strong>. This offer of employment will remain open until <strong>{offerExpiryDate}</strong>, unless rescinded or modified earlier. If you do decide to accept this offer of employment, please sign this letter, and return it to us as soon as possible.
           </li>
           <li>
             Remuneration and Salary Review The Total Gross Remuneration payable by the Company to you per annum is capped at <strong>Rs. {formatCurrency(ctc)}</strong>. All payments towards Salary and any other emoluments which you may be entitled to will be payable monthly by cheque or by transfer from the company\'s Account on or before 5th of every month. The Company however shall be entitled to deduct Taxes, if any, under the Laws in India with regard to payments to be made to you and shall furnish you necessary Certificates evidencing such deduction. Your salary will be reviewed annually, and will be subject to, and on the basis of, effective performance and results. The details of the salary break up is furnished as Annexure "A".
@@ -121,7 +121,7 @@ export const OfferLetter: React.FC<{ data: OfferData }> = ({ data }) => {
         
         <ul className="clauses">
           <li>
-            Remote Work Compliance As a condition of your employment, you are required to comply fully with Palate Networks\' Remote Work Policy. This includes but is not limited to demonstrating reliability and accessibility during working hours, adhering to security protocols, and ensuring the confidentiality of company information. Failure to follow the Remote Work Policy may result in disciplinary action, up to and including termination of employment.
+            Employees are expected to manage their time responsibly, meet performance expectations, and communicate proactively with their managers regarding their work schedules and availability. Failure to comply with the Flexible Work Policy may result in disciplinary action, up to and including termination of employment.
           </li>
           <li>
             Contractual Status and Notice Period Employment status is contingent upon the contract duration, with no default renewal or permanency. In the event that the employee\'s contract concludes, and no renewal notice is received from the client, the employee will be Separated promptly without any additional compensation. However, if the employee intends to resign before the contract\'s end, they must provide a One-month notice period. Your employment may be terminated by the company without notice or payment in lieu thereof if you commit any serious or persistent breach or non-observance of the terms or are guilty of any serious negligence or gross misconduct in connection with or affecting the business or affairs of the company so serious in nature that the terminating party could not reasonably be expected to continue the agreement for any period of time.
