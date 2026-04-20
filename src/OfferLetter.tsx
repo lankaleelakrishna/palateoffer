@@ -55,7 +55,10 @@ const EnvelopeIcon = () => (
 const Footer = () => (
   <div className="footer">
     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-      <MapIcon /> Plot No 5, Inorbit Mall Rd, opposite Durgam Cheruvu, Doctor's Colony, HITEC City, Hyderabad, Telangana 500081
+      <MapIcon /> 4th Floor,
+CoKarma Working Space
+Plot No 5, Inorbit Mall Rd, 
+opposite Durgam Cheruvu, HITEC City, Hyderabad, Telangana 500081
     </div>
     <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
       <EnvelopeIcon /> contact@palatenetworks.in
